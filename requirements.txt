@@ -1,0 +1,30 @@
+# Core LLM & Framework
+llama-index
+llama-index-llms-groq
+groq
+python-dotenv
+
+# Web UI & Auth
+streamlit
+streamlit-authenticator
+
+# Databases & Cache
+sqlalchemy             # For PostgreSQL ORM
+psycopg2-binary        # Postgres driver
+redis                  # For Redis cache
+chromadb               # For ChromaDB vector store
+llama-index-vector-stores-chroma
+
+# Analytics & Data
+pandas
+plotly
+
+# Voice Backend (Phase 7)
+fastapi
+uvicorn[standard]
+websockets
+streamlit-audiorecorder # For the fallback
+
+# Deployment & Testing
+gunicorn               # For running FastAPI in Docker
+pytest                 # For CI/CD tests
